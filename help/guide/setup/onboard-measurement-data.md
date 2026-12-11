@@ -15,11 +15,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: 3ce7e66b31332836fd6cc6137c94622436505cc9
 workflow-type: tm+mt
-source-wordcount: 2720
+source-wordcount: '2720'
 ht-degree: 4%
-
 ---
-
 # Adicionar e gerenciar dados de medição {#add-and-manage-measurement-data}
 
 >[!CONTEXTUALHELP]
@@ -55,13 +53,13 @@ Este documento descreve as etapas para adicionar dados de medição da campanha 
 
 Como anunciante, você pode fazer upload de seus dados de medição que contêm eventos de conversão para o Collaboration para usar em relatórios de medição de campanha. Os dados de conversão normalmente incluem campos como identificadores de usuário (por exemplo, email com hash ou IDs de dispositivo), carimbo de data e hora do evento de conversão e detalhes específicos do evento de conversão, como compra ou inscrição.
 
-Para originar dados de medição, navegue até a guia **[!UICONTROL Meus dados de medição]** no espaço de trabalho **[!UICONTROL Configuração]**. Selecione o ícone adicionar (![Ícone adicionar.](/help/assets/icons/plus.png)) e selecione **[!UICONTROL Dados de medição]**.
+Para originar dados de medição, navegue até a guia **[!UICONTROL Meus dados de medição]** no espaço de trabalho **[!UICONTROL Configuração]**. Select o ícone adicionar (![Ícone adicionar.](/help/assets/icons/plus.png)) e selecione **[!UICONTROL Dados de medição]**.
 
 Se esses forem seus primeiros dados de medição, você também poderá selecionar a opção **[!UICONTROL Adicionar]**.
 
 ![Guia Meus dados de medição com as opções Adicionar e Dados de medição realçadas.](../../assets/setup/add-manage-measurement-data/add-measurement-data.png){zoomable="yes"}
 
-A tela **[!UICONTROL Adicionar dados de medição]** é exibida, exibindo um resumo das etapas para a origem dos dados de medição. Selecione **[!UICONTROL Iniciar integração]**.
+A tela **[!UICONTROL Adicionar dados de medição]** é exibida, exibindo um resumo das etapas para a origem dos dados de medição. Select **[!UICONTROL Iniciar integração]**.
 
 ![A tela Adicionar dados de medição exibindo um resumo das etapas dos dados de medição de origem e a opção Iniciar integração realçada.](../../assets/setup/add-manage-measurement-data/add-measurement-data-screen.png){zoomable="yes"}
 
@@ -69,11 +67,11 @@ A tela **[!UICONTROL Adicionar dados de medição]** é exibida, exibindo um res
 
 Nesta etapa, é necessário configurar a conexão de dados e especificar os detalhes dos dados de medição.
 
-#### Selecionar tipo de dados de medição {#select-measurement-data-type}
+#### Tipo de dados de medição do Select {#select-measurement-data-type}
 
 O tipo de dados de medição define o tipo de eventos que você traz para a medição da campanha. Atualmente, dados de conversão é o tipo compatível.
 
-Selecione **[!UICONTROL Dados de conversão]** como o tipo de dados de medição, seguido de **[!UICONTROL Próximo]**.
+**[!UICONTROL Dados de conversão]** do Select como seu tipo de dados de medição, seguido de **[!UICONTROL Próximo]**.
 
 ![A etapa Detalhes e conexão de dados que destaca o tipo de dados de medição e a opção Próximo.](../../assets/setup/add-manage-measurement-data/select-measurement-data-type.png){zoomable="yes"}
 
@@ -89,19 +87,19 @@ Para adicionar uma conexão de dados, selecione **[!UICONTROL Adicionar nova con
 
 Em seguida, escolha a origem da conexão de dados. No momento, o Adobe Experience Platform é a única fonte de dados compatível.
 
-Selecione sua fonte de dados e, em seguida, selecione **[!UICONTROL Próximo]**.
+Select sua fonte de dados e selecione **[!UICONTROL Próximo]**.
 
 ![A etapa Detalhes e conexão de dados destacando a opção Adobe Experience Platform e a opção Avançar.](../../assets/setup/add-manage-measurement-data/select-measurement-data-source.png){zoomable="yes"}
 
 #### Selecionar sandbox {#select-sandbox}
 
-Selecione a sandbox que inclui os dados de medição que você deseja usar para os relatórios de medição da campanha do Collaboration. Escolha a sandbox na lista de sandboxes disponíveis e selecione **[!UICONTROL Avançar]**.
+Select a sandbox que inclui os dados de medição que você deseja usar para os relatórios de medição de campanha do Collaboration. Escolha a sandbox na lista de sandboxes disponíveis e selecione **[!UICONTROL Avançar]**.
 
 ![A etapa Detalhes e conexão de dados que destaca a sandbox de produção e a opção Avançar.](../../assets/setup/add-manage-measurement-data/select-sandbox.png){zoomable="yes"}
 
-#### Selecionar conjunto de dados de medição {#select-measurement-dataset}
+#### Conjunto de dados de medição do Select {#select-measurement-dataset}
 
-Uma lista de conjuntos de dados na sandbox selecionada é exibida. Selecione um conjunto de dados como seus dados de medição e selecione **[!UICONTROL Próximo]**. Você pode usar a opção Pesquisar para filtrar e encontrar o conjunto de dados preferido.
+Uma lista de conjuntos de dados na sandbox selecionada é exibida. Select um conjunto de dados como seus dados de medição e selecione **[!UICONTROL Próximo]**. Você pode usar a opção Pesquisar para filtrar e encontrar o conjunto de dados preferido.
 
 ![A etapa Detalhes e conexão de dados destacando a opção Pesquisar, o Conjunto de Dados de Exemplo do Evento e a opção Próximo.](../../assets/setup/add-manage-measurement-data/select-measurement-dataset.png){zoomable="yes"}
 
@@ -121,11 +119,11 @@ Para enriquecer os dados do evento, selecione a opção **[!UICONTROL Chave de j
 
 ![A tela Mapeamento com a opção de chave de junção de campo do Source está realçada.](../../assets/setup/add-manage-measurement-data/select-source-field-join-key.png){zoomable="yes"}
 
-Na caixa de diálogo **[!UICONTROL Chave de ingresso do campo do Source]**, escolha o campo de origem, seguido por **[!UICONTROL Selecionar]**.
+Na caixa de diálogo **[!UICONTROL Chave de ingresso do campo do Source]**, escolha o campo de origem, seguido por **[!UICONTROL Select]**.
 
 ![A caixa de diálogo da chave de ingresso do campo do Source realçando o campo do Source e a opção Avançar.](../../assets/setup/add-manage-measurement-data/source-field-join-key-dialog.png){zoomable="yes"}
 
-Em seguida, selecione a opção **[!UICONTROL Chave de ingresso do perfil]**. Na caixa de diálogo **[!UICONTROL Chave de ingresso do perfil]**, selecione o campo de perfil na lista. Você pode usar a opção Search para localizar o campo desejado. Em seguida, escolha **[!UICONTROL Selecionar]** para confirmar.
+Em seguida, selecione a opção **[!UICONTROL Chave de ingresso do perfil]**. Na caixa de diálogo **[!UICONTROL Chave de ingresso do perfil]**, selecione o campo de perfil na lista. Você pode usar a opção Search para localizar o campo desejado. Em seguida, escolha **[!UICONTROL Select]** para confirmar.
 
 ![A caixa de diálogo da chave de ingresso do Perfil destacando a chave de Pesquisa, o campo de perfil selecionado e a opção Avançar.](../../assets/setup/add-manage-measurement-data/profile-join-key-dialog.png){zoomable="yes"}
 
@@ -135,11 +133,11 @@ Para começar a mapear campos de origem dos dados de medição para os campos de
 
 ![A tela Mapeamento com o campo de origem vazio realçado.](../../assets/setup/add-manage-measurement-data/mapping-screen.png){zoomable="yes"}
 
-A caixa de diálogo **[!UICONTROL Selecionar campo de origem]** é exibida, exibindo uma lista de campos de origem disponíveis agrupados em opções como **[!UICONTROL Namespace de identidade]** e **[!UICONTROL Esquema de evento]**. Você pode usar a opção de pesquisa para filtrar e localizar o campo de origem na lista.
+A caixa de diálogo **[!UICONTROL Campo de origem do Select]** é exibida, exibindo uma lista de campos de origem disponíveis agrupados em opções como **[!UICONTROL Namespace de identidade]** e **[!UICONTROL Esquema de evento]**. Você pode usar a opção de pesquisa para filtrar e localizar o campo de origem na lista.
 
-Escolha o campo de origem desejado, seguido por **[!UICONTROL Selecionar]**.
+Escolha o campo de origem desejado, seguido por **[!UICONTROL Select]**.
 
-![A caixa de diálogo Selecionar campo de origem destacando o campo de origem Emails e a opção Selecionar.](../../assets/setup/add-manage-measurement-data/select-source-field-dialog.png){zoomable="yes"}
+![A caixa de diálogo do campo de origem do Select destacando o campo de origem Emails e a opção Select.](../../assets/setup/add-manage-measurement-data/select-source-field-dialog.png){zoomable="yes"}
 
 Em seguida, use o menu suspenso para mapear o campo de origem selecionado para um campo de destino apropriado. Todos os campos de destino disponíveis são as [chaves de correspondência configuradas para sua conta do Collaborator](./onboard-account.md#set-up-match-keys).
 
@@ -162,7 +160,7 @@ Para confirmar sua confirmação, selecione **[!UICONTROL Avançar]**.
 Se você [habilitar o enriquecimento do perfil durante a etapa de mapeamento](#enrich-event-data), poderá configurar políticas de consentimento a partir de uma lista de opções predefinidas. Isso inclui:
 
 * **Ações de marketing**: use essas ações de marketing para controlar quais dados de público-alvo trazer para a Collaboration da Experience Platform.
-* **Regras de consentimento**: selecione as regras de consentimento a serem aplicadas aos dados que estão sendo originados na Collaboration.
+* **Regras de consentimento**: o Select define as regras de consentimento a serem aplicadas aos dados que estão sendo originados na Collaboration.
 * **Público-alvo**: use o filtro de público-alvo para incluir ou excluir perfis de público-alvo para consentimento.
 
 >[!NOTE]
@@ -172,23 +170,23 @@ Se você [habilitar o enriquecimento do perfil durante a etapa de mapeamento](#e
 >* [Visão geral dos rótulos de uso de dados](https://experienceleague.adobe.com/pt-br/docs/experience-platform/data-governance/labels/overview){target="_blank"}
 >* [Glossário](https://experienceleague.adobe.com/pt-br/docs/experience-platform/data-governance/labels/reference){target="_blank"}
 
-Selecione as configurações preferenciais e, em seguida, selecione **[!UICONTROL Avançar]**.
+Select as configurações preferenciais e selecione **[!UICONTROL Avançar]**.
 
 ![A tela Gerenciar consentimento mostrando as opções de configuração de consentimento quando o enriquecimento do perfil está habilitado, com a opção Avançar realçada.](../../assets/setup/add-manage-measurement-data/manage-consent-configuration-options.png){zoomable="yes"}
 
-Antes de continuar, você precisa confirmar e aceitar os termos na caixa de diálogo **[!UICONTROL Política de governança e ações de imposição]**. Marque a caixa de seleção, seguida de **[!UICONTROL OK]**.
+Antes de continuar, você precisa confirmar e aceitar os termos na caixa de diálogo **[!UICONTROL Política de governança e ações de imposição]**. Select a caixa de seleção, seguida por **[!UICONTROL OK]**.
 
 ![A caixa de diálogo Política de governança e ações de imposição mostrando a caixa de seleção e a opção OK destacadas.](../../assets/setup/add-manage-measurement-data/governance-policy-enforcement-actions-dialog.png){zoomable="yes"}
 
 #### Filtro de público-alvo {#audience-filter}
 
-Para incluir ou excluir determinados perfis de público-alvo para consentimento, use o menu suspenso **[!UICONTROL Filtro de público-alvo]**. Após selecionar esse filtro, a interface será atualizada para exibir a opção **[!UICONTROL Procurar públicos-alvo]**. Selecione **[!UICONTROL Procurar públicos]**.
+Para incluir ou excluir determinados perfis de público-alvo para consentimento, use o menu suspenso **[!UICONTROL Filtro de público-alvo]**. Após selecionar esse filtro, a interface será atualizada para exibir a opção **[!UICONTROL Procurar públicos-alvo]**. **[!UICONTROL Procurar públicos-alvo]** do Select.
 
 ![A tela Gerenciar consentimento mostrando a opção Procurar públicos-alvo depois que o filtro de público-alvo é selecionado.](../../assets/setup/add-manage-measurement-data/browse-audiences.png){zoomable="yes"}
 
-A caixa de diálogo **[!UICONTROL Selecionar públicos-alvo]** é exibida. Escolha um público da lista, seguido por **[!UICONTROL Selecionar]**.
+A caixa de diálogo **[!UICONTROL Públicos-alvo do Select]** é exibida. Escolha um público da lista, seguido por **[!UICONTROL Select]**.
 
-![A caixa de diálogo Selecionar públicos-alvo destacando o público-alvo selecionado e a opção Selecionar.](../../assets/setup/add-manage-measurement-data/select-audiences-dialog.png){zoomable="yes"}
+![A caixa de diálogo Públicos-alvo do Select destacando o público-alvo selecionado e a opção do Select.](../../assets/setup/add-manage-measurement-data/select-audiences-dialog.png){zoomable="yes"}
 
 O público-alvo escolhido agora é exibido, com a opção de removê-lo, se necessário. Examine suas configurações de consentimento e selecione **[!UICONTROL Avançar]**.
 
@@ -206,19 +204,19 @@ Você pode inserir um valor para a conversão ou deixá-lo vazio se não quiser 
 
 ![A tela Adicionar evento de conversão destacando a opção de valor de Conversão.](../../assets/setup/add-manage-measurement-data/conversion-value.png){zoomable="yes"}
 
-Em seguida, você precisa especificar a chave de duplicação para indicar quais linhas no conjunto de dados do evento pertencem ao mesmo evento de conversão subjacente (por exemplo, o mesmo carimbo de data e hora durante um processo de inscrição). Isso impede a contagem da mesma conversão várias vezes nos relatórios de medição. Para fazer isso, selecione **[!UICONTROL Chave de duplicação]**. Na caixa de diálogo **[!UICONTROL Chave de duplicação]**, localize e escolha a chave, seguida por **[!UICONTROL Selecionar]**.
+Em seguida, você precisa especificar a chave de duplicação para indicar quais linhas no conjunto de dados do evento pertencem ao mesmo evento de conversão subjacente (por exemplo, o mesmo carimbo de data e hora durante um processo de inscrição). Isso impede a contagem da mesma conversão várias vezes nos relatórios de medição. Para fazer isso, selecione **[!UICONTROL Chave de duplicação]**. Na caixa de diálogo **[!UICONTROL Chave de duplicação]**, localize e escolha a chave, seguida de **[!UICONTROL Select]**.
 
-![A caixa de diálogo Chave de Duplicação mostrando a chave selecionada e a opção Selecionar.](../../assets/setup/add-manage-measurement-data/duplication-key-dialog.png){zoomable="yes"}
+![A caixa de diálogo Chave de Duplicação mostrando a chave selecionada e a opção Select.](../../assets/setup/add-manage-measurement-data/duplication-key-dialog.png){zoomable="yes"}
 
 Depois de especificar a chave de duplicação, você pode adicionar até **5** condições para incluir somente linhas relevantes do conjunto de dados do evento para a conversão. Escolha aplicar todas ou qualquer uma dessas condições.
 
-Selecione **[!UICONTROL Adicionar condição]** e selecione a opção de condição.
+Select **[!UICONTROL Adicione a condição]** e selecione a opção de condição.
 
 ![A tela Adicionar evento de conversão realçando a opção de condição após selecionar a opção Adicionar condição.](../../assets/setup/add-manage-measurement-data/add-condition.png){zoomable="yes"}
 
-Na caixa de diálogo **[!UICONTROL Selecionar campo de origem]**, localize e escolha um campo de origem para a regra de condição, seguido por **[!UICONTROL Selecionar]**.
+Na caixa de diálogo **[!UICONTROL Campo de origem do Select]**, localize e escolha um campo de origem para a regra de condição, seguido por **[!UICONTROL Select]**.
 
-![A caixa de diálogo Selecionar campo de origem destacando o campo Tipo de Evento e a opção Selecionar.](../../assets/setup/add-manage-measurement-data/select-condition-field.png){zoomable="yes"}
+![A caixa de diálogo do campo de origem do Select destacando o campo Tipo de Evento e a opção do Select.](../../assets/setup/add-manage-measurement-data/select-condition-field.png){zoomable="yes"}
 
 Use o menu suspenso para selecionar um operador lógico e, em seguida, insira o valor da regra de configuração.
 
@@ -287,9 +285,9 @@ Na caixa de diálogo **[!UICONTROL Editar detalhes da conversão]**, use o menu 
 
 ![A caixa de diálogo Editar detalhes da conversão com a opção de Exemplo de ID de pessoa foi realçada.](/help/assets/setup/add-manage-measurement-data/edit-conversion-details-dialog.png){zoomable="yes"}
 
-A caixa de diálogo **[!UICONTROL Chave de duplicação]** exibe uma lista de campos disponíveis agrupados em opções como **[!UICONTROL Namespace de identidade]** e **[!UICONTROL Esquema de evento]**. Localize e escolha a chave desejada, seguida por **[!UICONTROL Selecionar]**.
+A caixa de diálogo **[!UICONTROL Chave de duplicação]** exibe uma lista de campos disponíveis agrupados em opções como **[!UICONTROL Namespace de identidade]** e **[!UICONTROL Esquema de evento]**. Localize e escolha a chave desejada, seguida por **[!UICONTROL Select]**.
 
-![A caixa de diálogo Chave de Duplicação mostrando a chave escolhida e a opção Selecionar.](../../assets/setup/add-manage-measurement-data/edit-duplication-key-dialog.png){zoomable="yes"}
+![A caixa de diálogo Chave de Duplicação mostrando a chave escolhida e a opção Select.](../../assets/setup/add-manage-measurement-data/edit-duplication-key-dialog.png){zoomable="yes"}
 
 Após a conclusão, revise as atualizações e selecione **[!UICONTROL Salvar]** para aplicar as alterações.
 
@@ -305,7 +303,7 @@ Para editar condições, selecione **[!UICONTROL Editar]** no painel **[!UICONTR
 
 ![A página de evento Visita ao Site que destaca a opção Editar no painel Condições.](/help/assets/setup/add-manage-measurement-data/edit-conditions.png){zoomable="yes"}
 
-Na caixa de diálogo **[!UICONTROL Editar regras de conversão]**, você pode exibir os detalhes atuais de todas as condições. Selecione uma opção de condição existente para atualizar seus detalhes, incluindo campo de origem, regra lógica e valor.
+Na caixa de diálogo **[!UICONTROL Editar regras de conversão]**, você pode exibir os detalhes atuais de todas as condições. Select uma opção de condição existente para atualizar seus detalhes, incluindo campo de origem, regra lógica e valor.
 
 ![A caixa de diálogo Editar regras de conversão destacando as opções para editar o campo de origem, a regra lógica e o valor de uma condição existente.](/help/assets/setup/add-manage-measurement-data/edit-exisiting-condition.png){zoomable="yes"}
 
@@ -313,9 +311,9 @@ Para incluir regras de conversão adicionais, selecione **[!UICONTROL Adicionar 
 
 ![A caixa de diálogo Editar regras de conversão mostrando a nova opção de condição vazia após selecionar a opção Adicionar condição.](/help/assets/setup/add-manage-measurement-data/edit-conversion-rules-add-condition.png){zoomable="yes"}
 
-Na caixa de diálogo **[!UICONTROL Selecionar campo de origem]**, você pode ver campos disponíveis agrupados em opções como **[!UICONTROL Namespace de identidade]** e **[!UICONTROL Esquema de evento]**. Selecione o campo apropriado que deseja usar para a sua condição e escolha **[!UICONTROL Selecionar]**. Você pode usar a opção **[!UICONTROL Pesquisar]** para localizar rapidamente seu campo preferido.
+Na caixa de diálogo **[!UICONTROL Campo de origem do Select]**, você pode ver campos disponíveis agrupados em opções como **[!UICONTROL Namespace de identidade]** e **[!UICONTROL Esquema de evento]**. Select o campo apropriado que você deseja usar para a sua condição, em seguida, escolha **[!UICONTROL Select]**. Você pode usar a opção **[!UICONTROL Pesquisar]** para localizar rapidamente seu campo preferido.
 
-![A caixa de diálogo Selecionar campo de origem mostrando o campo escolhido e a opção Selecionar.](../../assets/setup/add-manage-measurement-data/edit-condition-source-key.png){zoomable="yes"}
+![A caixa de diálogo do campo de origem do Select mostrando o campo escolhido e a opção do Select.](../../assets/setup/add-manage-measurement-data/edit-condition-source-key.png){zoomable="yes"}
 
 Em seguida, use o menu suspenso para selecionar um operador lógico na lista disponível e inserir um valor para a condição.
 
