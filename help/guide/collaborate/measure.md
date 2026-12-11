@@ -2,7 +2,7 @@
 title: Medir desempenho
 description: Meça o desempenho de suas campanhas em diferentes canais. Saiba como usar e interpretar vários relatórios.
 audience: admin, publisher, advertiser
-badgelimitedavailability: label="Disponibilidade limitada" type="Informative" url="https://helpx.adobe.com/br/legal/product-descriptions/real-time-customer-data-platform-collaboration.html newtab=true"
+badgelimitedavailability: label="Disponibilidade limitada" type="Informative" url="https://helpx.adobe.com/legal/product-descriptions/real-time-customer-data-platform-collaboration.html newtab=true"
 exl-id: c92b263e-1f96-49f1-841a-ef2e97a4cb9a
 TQID: https://experienceleague.adobe.com/pr-qF4sd-NHd55kxh1dCstHRnVCUEhIvtv-47-ljiu4
 product_v2:
@@ -18,11 +18,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: ab26b139fe8ea3d22e38b234b55862c4d83b5c54
 workflow-type: tm+mt
-source-wordcount: 2776
+source-wordcount: '2776'
 ht-degree: 5%
-
 ---
-
 # Medir desempenho
 
 {{limited-availability-release-note}}
@@ -62,7 +60,7 @@ Para exibir os relatórios disponíveis na guia mensuração:
 2. Para o projeto desejado e selecione **[!UICONTROL Exibir]**.
 3. No projeto, selecione a guia **[!UICONTROL Medida]**.
 
-Selecione **[!UICONTROL Exibir relatório completo]** para acessar os vários relatórios disponíveis, detalhados mais abaixo.
+Select **[!UICONTROL Exibir relatório completo]** para acessar os vários relatórios disponíveis, detalhados mais abaixo.
 
 ![Como acessar a guia de medição em um projeto.](/help/assets/collaborate/measure/measurement.gif)
 
@@ -174,7 +172,7 @@ Em seguida, selecione a campanha desejada no menu suspenso **[!UICONTROL ID de c
 
 ![A tela Criar relatório de medição mostrando o menu suspenso ID de Campanha expandido.](/help/assets/collaborate/measure/campaign-id.png)
 
-Em seguida, especifique o período que deseja que o relatório cubra. Selecione **[!UICONTROL Intervalo de datas do relatório]** e use o calendário para escolher as datas de início e término.
+Em seguida, especifique o período que deseja que o relatório cubra. Select **[!UICONTROL Relate o intervalo de datas]** e, em seguida, use o calendário para escolher as datas de início e término.
 
 ![A tela Criar relatório de medição mostrando o calendário de intervalo de datas do Relatório.](/help/assets/collaborate/measure/report-date-range.png)
 
@@ -182,7 +180,7 @@ Em seguida, especifique o período que deseja que o relatório cubra. Selecione 
 
 **Data de execução do relatório**
 
-Na seção **[!UICONTROL Detalhes do relatório]**, escolha a data em que o relatório deve ser executado. Selecione **[!UICONTROL Data de execução do relatório]** e escolha sua data preferida no calendário.
+Na seção **[!UICONTROL Detalhes do relatório]**, escolha a data em que o relatório deve ser executado. **[!UICONTROL Data de execução do relatório]** do Select e escolha sua data preferida no calendário.
 
 * Se você escolher a data de hoje ou uma data no passado, o relatório **Resumo da campanha** será executado imediatamente.
 * Se você escolher uma data futura, o relatório de **Resumo da campanha** será executado nesse dia.
@@ -235,7 +233,7 @@ Leia e siga as etapas na seção [Criar relatório de resumo da campanha](#creat
 > 
 > Por exemplo, se o intervalo de datas do relatório terminar em 15 de junho e a janela de lookback for de 14 dias, a data de execução do relatório será 30 de junho ou posterior.
 
-Na seção **[!UICONTROL Detalhes do relatório]**, escolha a data em que o relatório deve ser executado. Selecione **[!UICONTROL Data de execução do relatório]** e escolha sua data preferida no calendário.
+Na seção **[!UICONTROL Detalhes do relatório]**, escolha a data em que o relatório deve ser executado. **[!UICONTROL Data de execução do relatório]** do Select e escolha sua data preferida no calendário.
 
 **Tipo de relatório**
 
@@ -270,13 +268,13 @@ Assim que estiver disponível, você poderá exibir seu relatório a qualquer mo
 
 Atualize as configurações do relatório de medição para garantir que ele forneça a análise correta de sua campanha em um período específico e seja executado na data desejada.
 
-Para começar, navegue até o espaço de trabalho do relatório de medição que deseja atualizar. Selecione o ícone de edição (![Ícone de edição](/help/assets/icons/edit.png)) ao lado do ícone de exclusão.
+Para começar, navegue até o espaço de trabalho do relatório de medição que deseja atualizar. Select o ícone de edição (![ícone de edição](/help/assets/icons/edit.png)) ao lado do ícone de exclusão.
 
 ![O espaço de trabalho do relatório de medição com o ícone Editar realçado.](/help/assets/collaborate/measure/edit-report.png)
 
 >[!TIP]
 >
->Na guia **[!UICONTROL Medida]**, navegue até a seção de relatório que deseja editar. Selecione o ícone de edição (![Ícone de edição](/help/assets/icons/edit.png)) ao lado de **[!UICONTROL Exibir relatório completo]** para atualizar suas configurações.
+>Na guia **[!UICONTROL Medida]**, navegue até a seção de relatório que deseja editar. Select o ícone de edição (![Ícone de edição](/help/assets/icons/edit.png)) ao lado de **[!UICONTROL Exibir relatório completo]** para atualizar suas configurações.
 >![A guia Measure que destaca o ícone Edit em uma seção de relatório.](/help/assets/collaborate/measure/measure-tab-edit-report.png)
 
 A caixa de diálogo **[!UICONTROL Editar relatório de medição]** é exibida com as configurações atuais do relatório nas seguintes seções:
@@ -303,7 +301,7 @@ Insira um nome de relatório amigável atualizado para capturar suas alteraçõe
 
 ### Editar detalhes do relatório {#edit-report-details}
 
-Para agendar o relatório para uma data diferente, navegue até a seção **[!UICONTROL Detalhes do relatório]**. Selecione a opção data de execução atual e, em seguida, use o calendário para escolher sua data preferencial.
+Para agendar o relatório para uma data diferente, navegue até a seção **[!UICONTROL Detalhes do relatório]**. Select a opção da data de execução atual, em seguida, use o calendário para escolher sua data preferida.
 
 ![A caixa de diálogo Editar relatório de medição destacando o calendário de datas de execução do Relatório.](/help/assets/collaborate/measure/edit-report-run-date.png)
 
